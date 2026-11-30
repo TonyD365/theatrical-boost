@@ -1,0 +1,2 @@
+{ "required": false, "package": "dev.tonyd365.theatricalboost.mixin", "plugin": "dev.tonyd365.theatricalboost.mixin.Plugin",
+  "compatibilityLevel": "JAVA_17", "client": ["ProgramMixin", "RaymarchMixin", "ShaderInstanceMixin"], "injectors": { "defaultRequire": 0 } }

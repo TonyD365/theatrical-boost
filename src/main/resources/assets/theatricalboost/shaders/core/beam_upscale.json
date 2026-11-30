@@ -1,0 +1,3 @@
+{ "blend": {"func": "add", "srcrgb": "one", "dstrgb": "one", "srcalpha": "0", "dstalpha": "1"}, "vertex": "theatricalboost:beam_upscale", "fragment": "theatricalboost:beam_upscale", "attributes": ["Position"],
+  "samplers": [{"name": "Beams"}, {"name": "Depth"}],
+  "uniforms": [{"name": "LowSize", "type": "float", "count": 2, "values": [1.0, 1.0]}, {"name": "InvZ", "type": "float", "count": 4, "values": [0.0, 0.0, 0.0, 0.0]}] }
