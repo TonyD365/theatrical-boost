@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "theatricalboost",
+  "version": "${version}",
+  "name": "Theatrical Boost",
+  "description": "Faster stage light beams for Theatrical: Extra Lights: half-resolution beams, a cheaper beam shader with shadows kept, automatic quality.",
+  "authors": ["TonyD365"],
+  "contact": { "sources": "https://github.com/TonyD365/theatrical-boost", "issues": "https://github.com/TonyD365/theatrical-boost/issues" },
+  "license": "MIT",
+  "icon": "assets/theatricalboost/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.tonyd365.theatricalboost.TheatricalBoost"] },
+  "mixins": ["theatricalboost.mixins.json"],
+  "depends": { "fabricloader": "${fabricloader}", "minecraft": "${minecraft}", "java": "${java}", "fabric-api": "*" },
+  "suggests": { "theatricalextralights": ">=1.4.13" }
+}

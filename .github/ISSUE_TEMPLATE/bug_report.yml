@@ -1,0 +1,18 @@
+name: Bug report
+description: Beams look wrong, a crash, or no speed-up
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What happened, description: "Add a screenshot and the output of /theatricalboost stats" }
+    validations: { required: true }
+  - type: input
+    id: versions
+    attributes: { label: Versions, placeholder: "Theatrical Boost, Extra Lights, Sodium, Iris" }
+    validations: { required: true }
+  - type: input
+    id: gpu
+    attributes: { label: GPU and system }
+  - type: textarea
+    id: log
+    attributes: { label: Log or crash report, render: text }
