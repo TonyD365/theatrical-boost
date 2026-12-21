@@ -40,14 +40,14 @@ dependencies {
     modImplementation("maven.modrinth:theatrical:${prop("theatrical_version")}")
     modImplementation("maven.modrinth:architectury-api:${prop("architectury_version")}")
     // Theatrical's own libraries (nested in its jar, which the dev run does not unpack)
-    "localRuntime"("org.yaml:snakeyaml:2.2")
+    "localRuntime"("org.yaml:snakeyaml:2.7")
     "localRuntime"("ch.bildspur:artnet4j:0.6.3")
     modImplementation("maven.modrinth:theatrical-extra-lights:vRBqaKyL")
     if (findProperty("sodium") == "true") {
         modLocalRuntime("maven.modrinth:sodium:mc1.20.1-0.5.13-fabric")
         modLocalRuntime("maven.modrinth:iris:1.7.6+1.20.1")
-        "localRuntime"("org.antlr:antlr4-runtime:4.13.1")
-        "localRuntime"("io.github.douira:glsl-transformer:2.0.1")
+        "localRuntime"("org.antlr:antlr4-runtime:4.13.2")
+        "localRuntime"("io.github.douira:glsl-transformer:2.0.2")
         "localRuntime"("org.anarres:jcpp:1.4.14")
     }
 }
